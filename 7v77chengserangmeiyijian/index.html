@@ -1,0 +1,925 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7v7.7成色_潮玩成色分级标准_7v7.7成色查询平台</title>
+<meta name="description" content="7v7.7成色是潮玩与收藏品成色评估平台，提供7v7.7成色分级标准、成色查询、鉴定指南与实拍参考，帮助玩家判断藏品真实成色。">
+<meta name="keywords" content="7v7.7成色,成色分级标准,潮玩成色评估,成色查询,收藏品鉴定">
+<link rel="canonical" href="https://www.7v7-7chengse.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "7v7.7成色",
+  "url": "https://www.7v7-7chengse.example/",
+  "description": "7v7.7成色是潮玩与收藏品成色评估平台，提供成色分级标准、查询与鉴定指南。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.7v7-7chengse.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#5a4fcf;
+  --brand-deep:#3f368f;
+  --brand-soft:#eceafc;
+  --accent:#19a89a;
+  --accent-soft:#e2f5f3;
+  --ink:#1b1c2a;
+  --ink-2:#4a4d63;
+  --ink-3:#7b7f96;
+  --line:#e3e4ee;
+  --bg:#f7f7fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(38,36,90,.08);
+  --shadow-hover:0 14px 34px rgba(38,36,90,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.15rem;letter-spacing:.02em;
+  color:var(--ink);text-decoration:none;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+}
+.logo span em{color:var(--brand);font-style:normal}
+
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .65rem;font-size:1.1rem;color:var(--ink);
+}
+.nav-list{
+  list-style:none;display:flex;gap:.25rem;margin:0;padding:0;
+}
+.nav-list a{
+  display:block;padding:.45rem .75rem;border-radius:9px;
+  color:var(--ink-2);font-size:.94rem;font-weight:500;
+}
+.nav-list a:hover{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.nav-list a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% -10%, #dcd8ff 0%, transparent 70%),
+    radial-gradient(700px 380px at 92% 10%, #cfeff0 0%, transparent 68%),
+    linear-gradient(160deg,#fdfdff 0%,#f2f1fb 100%);
+  padding:clamp(2.6rem,7vw,5rem) 0 clamp(2.2rem,5vw,3.6rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);
+  align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.2vw,3rem);line-height:1.28;margin:.4rem 0 1rem;
+  letter-spacing:-.01em;
+}
+.hero h1 em{color:var(--brand);font-style:normal}
+.hero p.lead{color:var(--ink-2);font-size:clamp(1rem,1.5vw,1.1rem);margin:0 0 1.5rem;max-width:52ch}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--accent-soft);color:#0f7469;
+  font-size:.82rem;font-weight:600;padding:.3rem .8rem;border-radius:999px;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.7rem 1.4rem;border-radius:12px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(90,79,207,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+
+.hero-card{
+  background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);
+  padding:1.1rem;border:1px solid var(--line);
+}
+.hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover}
+.hero-card figcaption{font-size:.85rem;color:var(--ink-3);margin-top:.7rem}
+.hero-stats{display:flex;gap:1.4rem;margin-top:1.6rem;flex-wrap:wrap}
+.hero-stats div{min-width:88px}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2}
+.hero-stats span{font-size:.82rem;color:var(--ink-3)}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:64ch;margin-bottom:1.8rem}
+.section-head h2{
+  font-size:clamp(1.4rem,2.6vw,2rem);margin:.2rem 0 .6rem;line-height:1.35;
+}
+.section-head p{color:var(--ink-2);margin:0}
+.kicker{
+  font-size:.8rem;font-weight:700;letter-spacing:.14em;
+  color:var(--accent);text-transform:uppercase;
+}
+
+/* Grade cards */
+.grade-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem;
+}
+.grade-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;position:relative;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.grade-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:var(--brand)}
+.grade-tag{
+  display:inline-block;font-size:.75rem;font-weight:700;padding:.16rem .6rem;
+  border-radius:999px;background:var(--brand-soft);color:var(--brand-deep);margin-bottom:.6rem;
+}
+.grade-card h3{margin:.1rem 0 .5rem;font-size:1.05rem}
+.grade-card p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.grade-card .meter{
+  height:6px;border-radius:99px;background:var(--line);margin-top:.9rem;overflow:hidden;
+}
+.grade-card .meter i{display:block;height:100%;background:linear-gradient(90deg,var(--brand),var(--accent))}
+
+/* Split feature */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;
+}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.split h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:.2rem 0 .7rem}
+.split p{color:var(--ink-2);margin:0 0 .8rem}
+.check-list{list-style:none;padding:0;margin:0;display:grid;gap:.55rem}
+.check-list li{display:flex;gap:.55rem;align-items:flex-start;color:var(--ink-2);font-size:.95rem}
+.check-list li::before{
+  content:"✓";color:var(--accent);font-weight:800;flex:0 0 auto;
+}
+
+/* Filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.3rem;
+}
+.filter-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.4rem 1rem;font-size:.88rem;color:var(--ink-2);
+  transition:all .18s ease;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.32rem .5rem .32rem 1rem;
+}
+.search-box input{
+  border:none;outline:none;font-size:.9rem;background:transparent;
+  width:min(200px,42vw);font-family:inherit;color:var(--ink);
+}
+.result-note{font-size:.85rem;color:var(--ink-3);margin:.2rem 0 1rem}
+
+.article-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.1rem;
+}
+.post{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.post:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.post-thumb{aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft)}
+.post-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.post:hover .post-thumb img{transform:scale(1.05)}
+.post-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.post-body .cat{font-size:.75rem;font-weight:700;color:var(--accent)}
+.post-body h3{margin:0;font-size:1.05rem;line-height:1.45}
+.post-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.post-meta{
+  display:flex;align-items:center;gap:.8rem;font-size:.8rem;color:var(--ink-3);
+  margin-top:auto;padding-top:.4rem;flex-wrap:wrap;
+}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.3rem;background:none;border:1px solid var(--line);
+  border-radius:999px;padding:.2rem .7rem;font-size:.8rem;color:var(--ink-2);transition:all .18s ease;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.like-btn.liked{background:#ffeef0;border-color:#ffc4cc;color:#c0324a;font-weight:600}
+.fav-btn{
+  background:none;border:none;font-size:1rem;color:var(--ink-3);padding:.1rem .2rem;
+  transition:transform .18s ease,color .18s ease;
+}
+.fav-btn:hover{transform:scale(1.14);color:var(--brand)}
+.fav-btn.active{color:#e0a020}
+
+/* Process */
+.steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;counter-reset:step}
+.steps li{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;position:relative;
+}
+.steps li::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  display:block;font-size:1.25rem;font-weight:800;color:var(--brand);
+  margin-bottom:.4rem;letter-spacing:.05em;
+}
+.steps h3{margin:.1rem 0 .45rem;font-size:1rem}
+.steps p{margin:0;font-size:.89rem;color:var(--ink-2)}
+
+/* Quote band */
+.band{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 55%,#2c9a92 130%);
+  color:#fff;
+}
+.band h2{color:#fff;font-size:clamp(1.35rem,2.5vw,1.95rem);margin:.2rem 0 .7rem}
+.band p{color:rgba(255,255,255,.86);max-width:62ch;margin:0 0 1.3rem}
+.band-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem}
+.band-item{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);
+  border-radius:var(--radius);padding:1.1rem;
+}
+.band-item strong{display:block;font-size:1.1rem;margin-bottom:.3rem}
+.band-item span{font-size:.88rem;color:rgba(255,255,255,.82)}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem;max-width:860px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.15rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;
+  align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .icon{transition:transform .22s ease;color:var(--brand);font-size:1rem;flex:0 0 auto}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.15rem}
+.faq-a p{margin:0 0 1rem;font-size:.92rem;color:var(--ink-2)}
+.faq-item.open .faq-a{max-height:340px}
+
+/* CTA panel */
+.cta-panel{
+  background:var(--card);border:1px solid var(--line);border-radius:22px;
+  box-shadow:var(--shadow);padding:clamp(1.4rem,3.6vw,2.4rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(1rem,3vw,2rem);align-items:center;
+}
+.cta-panel h2{margin:.2rem 0 .6rem;font-size:clamp(1.3rem,2.4vw,1.8rem)}
+.cta-panel p{color:var(--ink-2);margin:0 0 1rem}
+.cta-panel img{border-radius:var(--radius)}
+
+/* Footer */
+.site-footer{
+  background:#171827;color:#b9bccd;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:1rem;
+}
+.footer-grid{
+  display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;
+}
+.site-footer h3{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+.site-footer p{font-size:.88rem;margin:0 0 .8rem;color:#9ea2b7}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.site-footer a{color:#b9bccd;font-size:.88rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8b8fa5;
+}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:clamp(1rem,3vw,2rem);bottom:clamp(1rem,3vw,2rem);
+  width:44px;height:44px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:40;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-deep)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#171827;color:#fff;padding:.6rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:60;
+  box-shadow:0 10px 26px rgba(0,0,0,.24);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-card{order:-1}
+  .split{grid-template-columns:1fr}
+  .cta-panel{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-list{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;gap:.15rem;display:none;box-shadow:var(--shadow);
+  }
+  .nav-list.open{display:flex}
+  .nav-list a{padding:.65rem .8rem}
+  .header-inner{position:relative}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .hero-stats{gap:1rem}
+  .footer-grid{grid-template-columns:1fr}
+  body{font-size:15.5px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="7v7.7成色首页">
+      <span class="logo-mark" aria-hidden="true">7.7</span>
+      <span>7v7.7<em>成色</em></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#standard" class="active">成色标准</a></li>
+        <li><a href="#gallery">评级案例</a></li>
+        <li><a href="#guide">鉴定指南</a></li>
+        <li><a href="#process">评估流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">成色分级 · 实拍可查 · 双人复核</span>
+        <h1 id="hero-title">7v7.7成色：让每一件潮玩藏品<em>成色分级</em>都有据可依</h1>
+        <p class="lead">7v7.7成色以统一的七档分级体系评估潮玩、手办与收藏品的真实品相。从盒角压痕到涂装溢色，从内构完整度到配件齐全度，每一项都对应清晰的判断口径与实拍对照，帮助玩家在交易、上架与自留之间做出更稳妥的选择。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#standard">查看分级标准</a>
+          <a class="btn btn-ghost" href="#gallery">浏览评级案例</a>
+        </div>
+        <div class="hero-stats" role="list">
+          <div role="listitem"><strong>7</strong><span>成色分级档位</span></div>
+          <div role="listitem"><strong>42</strong><span>细分检查项</span></div>
+          <div role="listitem"><strong>2人</strong><span>独立复核机制</span></div>
+          <div role="listitem"><strong>24h</strong><span>出具评级结果</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1608889175123-8ee362201f81?auto=format&fit=crop&w=900&q=70" alt="7v7.7成色评估工作台上排列的潮玩手办与放大镜，用于检查涂装与盒体品相">
+        <figcaption>评估台上的常规检查：盒体、涂装、配件与内构，逐项记录到 7v7.7成色评级表。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Standard -->
+  <section id="standard" aria-labelledby="std-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Grade Standard</span>
+        <h2 id="std-title">7v7.7成色分级标准：七档口径，边界清晰</h2>
+        <p>成色判断最怕“各说各话”。7v7.7成色把常见品相问题归纳为七个档位，每一档都写明可接受与不可接受的情形，评级时按最弱项定档，避免用优点抵扣明显瑕疵。</p>
+      </div>
+      <div class="grade-grid">
+        <article class="grade-card">
+          <span class="grade-tag">S 档</span>
+          <h3>全新未拆</h3>
+          <p>原厂封膜完整无破损，盒体棱角挺括，无压痕、无泛黄，吊牌与内衬齐全，属收藏级原始状态。</p>
+          <div class="meter" aria-hidden="true"><i style="width:100%"></i></div>
+        </article>
+        <article class="grade-card">
+          <span class="grade-tag">A+ 档</span>
+          <h3>近乎全新</h3>
+          <p>仅存在肉眼难察的细微痕迹，如封膜轻微擦花，本体涂装完整，配件无缺失，可作展示件。</p>
+          <div class="meter" aria-hidden="true"><i style="width:90%"></i></div>
+        </article>
+        <article class="grade-card">
+          <span class="grade-tag">A 档</span>
+          <h3>轻度使用痕迹</h3>
+          <p>盒体有细小压痕或边角轻微磨损，本体无掉漆与断件，关节松紧正常，附件齐全。</p>
+          <div class="meter" aria-hidden="true"><i style="width:80%"></i></div>
+        </article>
+        <article class="grade-card">
+          <span class="grade-tag">B+ 档</span>
+          <h3>明显使用痕迹</h3>
+          <p>盒面可见折痕或轻微褪色，涂装局部有细小溢色，本体结构完好，可正常摆放与把玩。</p>
+          <div class="meter" aria-hidden="true"><i style="width:68%"></i></div>
+        </article>
+        <article class="grade-card">
+          <span class="grade-tag">B 档</span>
+          <h3>瑕疵可见但不影响观感</h3>
+          <p>存在可描述的磕碰、划痕或配件替换，需在描述中明确标注，评级时会同步记录位置与面积。</p>
+          <div class="meter" aria-hidden="true"><i style="width:56%"></i></div>
+        </article>
+        <article class="grade-card">
+          <span class="grade-tag">C 档</span>
+          <h3>有修补或缺失</h3>
+          <p>经过粘接、补色或缺少小配件，主体仍可辨认与陈列，交易时须附缺陷说明与局部特写。</p>
+          <div class="meter" aria-hidden="true"><i style="width:38%"></i></div>
+        </article>
+        <article class="grade-card">
+          <span class="grade-tag">D 档</span>
+          <h3>配件或残品</h3>
+          <p>主体断裂、大面积掉漆或仅供拆件使用，仅作配件级流转，7v7.7成色会在报告中单独注明。</p>
+          <div class="meter" aria-hidden="true"><i style="width:20%"></i></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Split feature -->
+  <section aria-labelledby="why-title">
+    <div class="wrap split">
+      <div>
+        <span class="kicker">Why 7v7.7</span>
+        <h2 id="why-title">为什么成色分级需要一个统一标尺</h2>
+        <p>同一件藏品，在不同人眼中可能是“九成新”，也可能是“有轻微使用痕迹”。描述模糊会让价格差距拉到两成以上，也让买家承担了几乎全部的判断风险。7v7.7成色把主观感受转换成可复核的清单式记录，让“成色”从形容词变成可核对的事实。</p>
+        <p>我们把检查拆成盒体、本体、涂装、结构、配件与附属物六个维度，共 42 项。评级师逐项打勾并拍照留存，任何一项不满足档位要求即按最弱项定级。这样的规则看似严格，却让 7v7.7成色查询结果在交易场景中更容易被双方接受。</p>
+        <ul class="check-list">
+          <li>按最弱项定档，不用优点抵扣明显瑕疵</li>
+          <li>瑕疵位置、面积与修复痕迹逐条记录</li>
+          <li>双人独立复核，结论不一致时二次重检</li>
+          <li>报告附原图与局部特写，支持复核质询</li>
+        </ul>
+      </div>
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1558370781-d6196949e317?auto=format&fit=crop&w=900&q=70" alt="评级师使用放大镜与补光灯检查潮玩手办表面涂装细节，对应7v7.7成色涂装维度检查">
+        <figcaption style="font-size:.85rem;color:var(--ink-3);margin-top:.6rem">补光灯下检查涂装溢色与接缝，属于 7v7.7成色评级中的本体维度。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Gallery / filter -->
+  <section id="gallery" aria-labelledby="gal-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Cases</span>
+        <h2 id="gal-title">7v7.7成色评级案例与成色查询参考</h2>
+        <p>以下为近期公开的评级案例摘要，覆盖盒体、本体、配件与修复件等常见情形。可通过标签筛选或关键词检索，快速找到与手头藏品相近的案例对照。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="案例分类筛选">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="box">盒体品相</button>
+        <button class="filter-btn" data-filter="paint">涂装细节</button>
+        <button class="filter-btn" data-filter="parts">配件完整</button>
+        <button class="filter-btn" data-filter="repair">修复瑕疵</button>
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索案例关键词" aria-label="搜索评级案例">
+        </label>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">共 6 条案例</p>
+
+      <div class="article-grid" id="postGrid">
+        <article class="post" data-cat="box" data-title="封膜轻微擦花 近乎全新 盒角压痕">
+          <div class="post-thumb"><img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=800&q=70" alt="展示盒封膜轻微擦花的潮玩藏品，对应7v7.7成色A+档位判断"></div>
+          <div class="post-body">
+            <span class="cat">盒体品相</span>
+            <h3>封膜擦花如何定档：从 A+ 到 A 的分界线</h3>
+            <p>封膜表面出现细密擦花但未破洞、盒角无压痕时，按 7v7.7成色标准归入 A+ 档；若边角出现可触摸到的压痕，则降为 A 档。</p>
+            <div class="post-meta">
+              <span>2026-11-28</span>
+              <button class="like-btn" data-count="37">👍 37</button>
+              <button class="fav-btn" aria-label="收藏此案例" title="收藏">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="paint" data-title="涂装溢色 接缝 补光检查">
+          <div class="post-thumb"><img src="https://images.unsplash.com/photo-1607853202273-797f1c22a38e?auto=format&fit=crop&w=800&q=70" alt="补光灯下检查手办涂装溢色的特写，用于7v7.7成色涂装维度评级"></div>
+          <div class="post-body">
+            <span class="cat">涂装细节</span>
+            <h3>涂装溢色的定档逻辑：面积与位置优先</h3>
+            <p>溢色集中在接缝与背面、面积小于指甲盖时通常归入 B+；若出现在面部等视觉中心，即使面积很小也会下调一档并单独标注。</p>
+            <div class="post-meta">
+              <span>2026-11-25</span>
+              <button class="like-btn" data-count="52">👍 52</button>
+              <button class="fav-btn" aria-label="收藏此案例" title="收藏">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="parts" data-title="配件齐全 内构完整 吊牌 内衬">
+          <div class="post-thumb"><img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=800&q=70" alt="整理齐全的手办配件与吊牌内衬，展示7v7.7成色配件完整性检查"></div>
+          <div class="post-body">
+            <span class="cat">配件完整</span>
+            <h3>配件清单核对：少一件就差一个档位</h3>
+            <p>7v7.7成色在配件维度使用清单核对法，替换配件需注明来源，缺失小配件即使本体完美也会影响最终档位与交易定价。</p>
+            <div class="post-meta">
+              <span>2026-11-21</span>
+              <button class="like-btn" data-count="28">👍 28</button>
+              <button class="fav-btn" aria-label="收藏此案例" title="收藏">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="repair" data-title="粘接 补色 修复痕迹 特写">
+          <div class="post-thumb"><img src="https://images.unsplash.com/photo-1587334207407-3a9d5b7f6a4e?auto=format&fit=crop&w=800&q=70" alt="局部粘接与补色修复痕迹特写，对应7v7.7成色C档修复件评定"></div>
+          <div class="post-body">
+            <span class="cat">修复瑕疵</span>
+            <h3>修复件如何评级：痕迹可见即须披露</h3>
+            <p>粘接与补色在 7v7.7成色体系中统一归入 C 档评估区间，评级报告会附修复前后对比与接缝长度记录，避免后续争议。</p>
+            <div class="post-meta">
+              <span>2026-11-18</span>
+              <button class="like-btn" data-count="19">👍 19</button>
+              <button class="fav-btn" aria-label="收藏此案例" title="收藏">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="box" data-title="盒体泛黄 折痕 边角磨损">
+          <div class="post-thumb"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="纸盒边缘磨损与折痕细节，用于7v7.7成色盒体品相B档判定"></div>
+          <div class="post-body">
+            <span class="cat">盒体品相</span>
+            <h3>纸盒折痕与泛黄：不可逆老化怎么算</h3>
+            <p>纸盒泛黄属不可逆老化，评级时不作修复假设；折痕若未导致盒盖变形按 B+ 处理，若已影响开合则归入 B 档并附特写。</p>
+            <div class="post-meta">
+              <span>2026-11-14</span>
+              <button class="like-btn" data-count="44">👍 44</button>
+              <button class="fav-btn" aria-label="收藏此案例" title="收藏">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="paint" data-title="关节松紧 结构完整 摆放稳定">
+          <div class="post-thumb"><img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&w=800&q=70" alt="可动手办关节结构与摆放稳定性检查，对应7v7.7成色结构维度评估"></div>
+          <div class="post-body">
+            <span class="cat">涂装细节</span>
+            <h3>关节松紧度记录：可动件的隐藏评分项</h3>
+            <p>可动关节过松会影响站立稳定，7v7.7成色要求评级师记录每个关节的阻尼表现，此项仅作披露，不单独决定档位但影响定价建议。</p>
+            <div class="post-meta">
+              <span>2026-11-09</span>
+              <button class="like-btn" data-count="31">👍 31</button>
+              <button class="fav-btn" aria-label="收藏此案例" title="收藏">☆</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide / band -->
+  <section class="band" id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <span class="kicker" style="color:#9ef1e6">Field Guide</span>
+      <h2 id="guide-title">鉴定指南：自检时最容易被忽略的四个位置</h2>
+      <p>大多数成色误判并非来自复杂瑕疵，而是忽略了容易藏污纳垢的角落。下面四个位置是 7v7.7成色评级表里的高频加项，自检时建议逐一查看并拍照留存。</p>
+      <div class="band-grid">
+        <div class="band-item">
+          <strong>盒体折角与封膜</strong>
+          <span>压痕多在搬运时产生，侧光观察最易发现；封膜破洞需判断是否已进入内部。</span>
+        </div>
+        <div class="band-item">
+          <strong>涂装接缝处</strong>
+          <span>溢色与色差集中在接缝、凹凸交界，补光灯下 45 度角观察更准确。</span>
+        </div>
+        <div class="band-item">
+          <strong>配件内侧与吊牌</strong>
+          <span>替换配件常在涂装颜色与模具编号上露馅，需与官方清单逐项比对。</span>
+        </div>
+        <div class="band-item">
+          <strong>内构与支架孔位</strong>
+          <span>反复拆装会留下孔位白痕，属于结构维度的重要判断依据。</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section id="process" aria-labelledby="proc-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Process</span>
+        <h2 id="proc-title">7v7.7成色评估流程：四步出具可复核报告</h2>
+        <p>从提交到出具报告通常在一个工作日内完成，加急件可当日返回。整个流程强调记录可追溯，任何一档结论都能回到原始照片与检查清单。</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <h3>提交信息</h3>
+          <p>上传藏品多角度照片与配件清单，说明已知瑕疵与购买渠道，便于评级师预判检查重点。</p>
+        </li>
+        <li>
+          <h3>逐项检查</h3>
+          <p>按盒体、本体、涂装、结构、配件、附属物六个维度共 42 项检查，逐条记录并留存原图。</p>
+        </li>
+        <li>
+          <h3>双人复核</h3>
+          <p>两位评级师独立给出档位结论，出现分歧时启动二次重检，确认后再进入报告出具环节。</p>
+        </li>
+        <li>
+          <h3>出具报告</h3>
+          <p>输出含档位、瑕疵说明、特写图与定价参考的完整报告，支持对结论提出复核质询。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于 7v7.7成色的常见问题</h2>
+        <p>整理自近期咨询中重复度较高的问题，涉及评级边界、复核机制与报告使用方式。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q" aria-expanded="true">7v7.7成色与常见的“九成新”描述有什么区别？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>“九成新”属于主观描述，不同卖家的尺度差异很大。7v7.7成色用七档分级加 42 项检查清单替代模糊表述，每个档位都写明可接受与不可接受的情形，并按最弱项定档，结论可复核。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">盒体有压痕但本体完美，会怎么定档？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>盒体压痕属于盒体维度的扣分项，但不会直接压低本体档位。7v7.7成色的做法是对盒体与本体分别记录，再按整体最弱项给出综合档位，同时在报告中注明“本体状态优于外盒”，方便交易双方自行取舍。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">修复过的藏品还能评级吗？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以。修复件统一归入 C 档评估区间，报告会附修复位置、接缝长度与补色面积记录，并建议在交易描述中主动披露。隐瞒修复痕迹导致后续争议的，评级结果可申请复核重出。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">对评级结论有异议怎么办？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可在收到报告后七个工作日内提交复核申请，附上争议点对应的实拍图。复核由未参与初评的评级师执行，结论以书面形式反馈，复核不额外收费。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">7v7.7成色报告可以直接用于交易吗？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>报告的定位是品相事实记录与定价参考，并非官方鉴定证书。它可以让买卖双方对成色有一致认知，减少描述偏差引起的纠纷，但不对藏品的来源与真伪作法律意义上的担保。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">自检时需要准备哪些拍摄条件？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>建议使用柔和侧光拍摄，避免正面闪光灯造成的反光误判。需至少包含正反面全貌、盒体四角、涂装细节与配件平铺四组照片，分辨率不低于 1080p，以便评级师判断微小瑕疵。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / copy link -->
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta-panel">
+        <div>
+          <span class="kicker">Get Started</span>
+          <h2 id="cta-title">开始一次 7v7.7成色评估</h2>
+          <p>准备好藏品照片与配件清单，按页面引导提交即可。我们会在一个工作日内返回包含档位、瑕疵说明与特写图的评级报告，让成色判断变得可核对、可追溯。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#standard">查看分级标准</a>
+            <button class="btn btn-ghost" id="copyLinkBtn" type="button">复制本页链接</button>
+          </div>
+        </div>
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=800&q=70" alt="评级报告与藏品摆放于桌面，展示7v7.7成色评估交付成果">
+        </figure>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>7v7.7成色</h3>
+        <p>潮玩与收藏品成色评估平台，以七档分级与 42 项检查清单提供可复核的品相记录，服务于交易、上架与自留收藏等场景。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#standard">成色分级标准</a></li>
+          <li><a href="#gallery">评级案例</a></li>
+          <li><a href="#guide">鉴定指南</a></li>
+          <li><a href="#process">评估流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务内容</h3>
+        <ul>
+          <li><a href="#standard">成色查询</a></li>
+          <li><a href="#gallery">成色分级对照</a></li>
+          <li><a href="#process">双人复核报告</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li><a href="#cta-title">提交评估需求</a></li>
+          <li><a href="#faq">复核质询申请</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 7v7.7成色 · 成色分级与品相评估</span>
+      <span>页面更新于 2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  if(navToggle && navList){
+    navToggle.addEventListener('click', function(){
+      var open = navList.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    navList.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        navList.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      });
+    });
+  }
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(!toTop) return;
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+
+  /* FAQ */
+  document.querySelectorAll('#faqList .faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('#faqList .faq-item').forEach(function(it){
+        it.classList.remove('open');
+        var q = it.querySelector('.faq-q');
+        if(q) q.setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* Filter + search */
+  var posts = Array.prototype.slice.call(document.querySelectorAll('#postGrid .post'));
+  var resultNote = document.getElementById('resultNote');
+  var searchInput = document.getElementById('searchInput');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput && searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    posts.forEach(function(p){
+      var cat = p.getAttribute('data-cat');
+      var title = (p.getAttribute('data-title') || '').toLowerCase();
+      var text = p.textContent.toLowerCase();
+      var matchCat = (activeFilter === 'all' || cat === activeFilter);
+      var matchKw = (!kw || title.indexOf(kw) > -1 || text.indexOf(kw) > -1);
+      var show = matchCat && matchKw;
+      p.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(resultNote){
+      resultNote.textContent = visible > 0 ? ('共 ' + visible + ' 条案例') : '未找到匹配的案例，换一个关键词试试';
+    }
+  }
+
+  document.querySelectorAll('.filter-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      document.querySelectorAll('.filter-btn').forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeFilter = btn.getAttribute('data-filter') || 'all';
+      applyFilter();
+    });
+  });
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+  }
+
+  /* Likes */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var current = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      if(btn.classList.contains('liked')){
+        current = Math.max(0, current - 1);
+        btn.classList.remove('liked');
+        btn.textContent = '👍 ' + current;
+      } else {
+        current = current + 1;
+        btn.classList.add('liked');
+        btn.textContent = '👍 ' + current;
+        showToast('已点赞该案例');
+      }
+      btn.setAttribute('data-count', String(current));
+    });
+  });
+
+  /* Favorites */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      btn.textContent = active ? '★' : '☆';
+      showToast(active ? '已收藏该案例' : '已取消收藏');
+    });
+  });
+
+  /* Copy link */
+  var copyBtn = document.getElementById('copyLinkBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('本页链接已复制');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); showToast('本页链接已复制'); }
+        catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  }
+
+  /* Nav active state on scroll */
+  var sections = ['standard','gallery','guide','process','faq'];
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-list a'));
+  function updateNav(){
+    var pos = window.scrollY + 140;
+    var current = sections[0];
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href') || '';
+      if(href === '#' + current){ a.classList.add('active'); }
+      else { a.classList.remove('active'); }
+    });
+  }
+  window.addEventListener('scroll', updateNav, {passive:true});
+  updateNav();
+})();
+</script>
+</body>
+</html>
